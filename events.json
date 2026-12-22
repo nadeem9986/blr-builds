@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-23T02:54:31+05:30",
+ "updated": "2026-12-23T03:02:26+05:30",
  "events": [
   {
    "id": "luma-zojyqlj3",
@@ -241,6 +241,18 @@
    "venue": "Bengaluru",
    "url": "https://localz.events/e/build-a-claw-bangalore-245049",
    "note": "hands-on build day"
+  },
+  {
+   "id": "blr-physical-ai-agents",
+   "title": "Harnessing Physical AI & AI Agents",
+   "kind": "hands-on lab",
+   "category": "robotics",
+   "mode": "blr",
+   "start": "2027-01-16T11:00:00+05:30",
+   "end": "2027-01-16T18:30:00+05:30",
+   "venue": "Indiranagar, Bengaluru (location after RSVP)",
+   "url": "https://luru.life/e/harnessing-physical-ai-and-ai-agents/2027-01-16",
+   "note": "free · 40 seats · SO-101 robot arms · no experience needed"
   },
   {
    "id": "blr-devquest",
