@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-23T02:25:37+05:30",
+ "updated": "2026-12-23T02:54:31+05:30",
  "events": [
   {
    "id": "luma-zojyqlj3",
@@ -11,7 +11,8 @@
    "end": "2026-12-24T17:30:00.000+05:30",
    "venue": "Head Office - Param Innovation, Bengaluru",
    "url": "https://luma.com/zojyqlj3",
-   "note": ""
+   "note": "",
+   "category": "hardware"
   },
   {
    "id": "luma-qvw5kzkx",
@@ -22,7 +23,8 @@
    "end": "2026-12-27T19:00:00.000+05:30",
    "venue": "Bangalore Palace, Bengaluru",
    "url": "https://luma.com/qvw5kzkx",
-   "note": ""
+   "note": "",
+   "category": "conference"
   },
   {
    "id": "luma-dja0l68j",
@@ -33,7 +35,8 @@
    "end": "2026-12-26T18:00:00.000+05:30",
    "venue": "Kaarya Shared Workspaces, Bengaluru",
    "url": "https://luma.com/dja0l68j",
-   "note": ""
+   "note": "",
+   "category": "meetup"
   },
   {
    "id": "luma-8biksnmo",
@@ -44,7 +47,8 @@
    "end": "2026-12-26T20:00:00.000+05:30",
    "venue": "UrbanVault HSR Layout 477, Bengaluru",
    "url": "https://luma.com/8biksnmo",
-   "note": ""
+   "note": "",
+   "category": "meetup"
   },
   {
    "id": "luma-va32ttxh",
@@ -55,7 +59,8 @@
    "end": "2026-12-26T20:00:00.000+05:30",
    "venue": "Founder Startup House Bangalore, Bengaluru",
    "url": "https://luma.com/va32ttxh",
-   "note": ""
+   "note": "",
+   "category": "meetup"
   },
   {
    "id": "luma-d4ee3sz2",
@@ -66,7 +71,8 @@
    "end": "2026-12-26T19:00:00.000+05:30",
    "venue": "Bengaluru",
    "url": "https://luma.com/d4ee3sz2",
-   "note": ""
+   "note": "",
+   "category": "meetup"
   },
   {
    "id": "luma-l218pc0s",
@@ -77,7 +83,8 @@
    "end": "2026-12-27T13:00:00.000+05:30",
    "venue": "Founder Startup House Bangalore, Bengaluru",
    "url": "https://luma.com/l218pc0s",
-   "note": ""
+   "note": "",
+   "category": "meetup"
   },
   {
    "id": "luma-do7pxl1c",
@@ -88,7 +95,8 @@
    "end": "2026-12-27T19:00:00.000+05:30",
    "venue": "Bangalore International Centre, Bengaluru",
    "url": "https://luma.com/do7pxl1c",
-   "note": ""
+   "note": "",
+   "category": "conference"
   },
   {
    "id": "luma-4nay4zk2",
@@ -99,7 +107,8 @@
    "end": "2026-12-27T22:30:00.000+05:30",
    "venue": "Tapas Reading Cafe, Bengaluru",
    "url": "https://luma.com/4nay4zk2",
-   "note": ""
+   "note": "",
+   "category": "meetup"
   },
   {
    "id": "luma-avhxlwpu",
@@ -110,7 +119,8 @@
    "end": "2026-12-28T21:00:00.000+05:30",
    "venue": "Bengaluru",
    "url": "https://luma.com/avhxlwpu",
-   "note": ""
+   "note": "",
+   "category": "meetup"
   },
   {
    "id": "luma-34ynl5q7",
@@ -121,7 +131,8 @@
    "end": "2027-01-02T13:30:00.000+05:30",
    "venue": "National Institute of Advanced Studies NIAS, Bengaluru",
    "url": "https://luma.com/34ynl5q7",
-   "note": ""
+   "note": "",
+   "category": "meetup"
   },
   {
    "id": "luma-d48b5i34",
@@ -132,7 +143,8 @@
    "end": "2027-01-02T13:30:00.000+05:30",
    "venue": "Bengaluru",
    "url": "https://luma.com/d48b5i34",
-   "note": ""
+   "note": "",
+   "category": "meetup"
   },
   {
    "id": "luma-d74xiz76",
@@ -143,7 +155,8 @@
    "end": "2027-01-04T17:00:00.000+05:30",
    "venue": "GITAM Deemed to be University Bengaluru, Doddaballapura",
    "url": "https://luma.com/d74xiz76",
-   "note": ""
+   "note": "",
+   "category": "meetup"
   },
   {
    "id": "luma-ealp27if",
@@ -154,7 +167,8 @@
    "end": "2027-01-07T17:30:00.000+05:30",
    "venue": "Bengaluru",
    "url": "https://luma.com/ealp27if",
-   "note": ""
+   "note": "",
+   "category": "meetup"
   },
   {
    "id": "luma-wlip9tgs",
@@ -165,7 +179,8 @@
    "end": "2027-01-07T21:00:00.000+05:30",
    "venue": "Bengaluru",
    "url": "https://luma.com/wlip9tgs",
-   "note": ""
+   "note": "",
+   "category": "meetup"
   },
   {
    "id": "luma-gi3bqj24",
@@ -176,7 +191,8 @@
    "end": "2027-01-07T22:00:00.000+05:30",
    "venue": "Bengaluru, Bengaluru",
    "url": "https://luma.com/gi3bqj24",
-   "note": "MySQL creator and MariaDB co-founder"
+   "note": "MySQL creator and MariaDB co-founder",
+   "category": "meetup"
   },
   {
    "id": "luma-sii8xnij",
@@ -187,7 +203,8 @@
    "end": "2027-01-08T17:30:00.000+05:30",
    "venue": "Gangamuthanahalli",
    "url": "https://luma.com/sii8xnij",
-   "note": ""
+   "note": "",
+   "category": "conference"
   },
   {
    "id": "luma-a7t0k8pf",
@@ -198,7 +215,8 @@
    "end": "2027-01-08T20:00:00.000+05:30",
    "venue": "Gangamuthanahalli",
    "url": "https://luma.com/a7t0k8pf",
-   "note": ""
+   "note": "",
+   "category": "meetup"
   },
   {
    "id": "luma-staaake-8hw0",
@@ -209,7 +227,20 @@
    "end": "2027-01-08T20:00:00.000+05:30",
    "venue": "Bengaluru",
    "url": "https://luma.com/staaake-8hw0",
-   "note": ""
+   "note": "",
+   "category": "meetup"
+  },
+  {
+   "id": "blr-build-a-claw",
+   "title": "Build-A-Claw: Bangalore",
+   "kind": "build jam",
+   "category": "hardware",
+   "mode": "blr",
+   "start": "2027-01-13T08:30:00+05:30",
+   "end": "2027-01-13T17:00:00+05:30",
+   "venue": "Bengaluru",
+   "url": "https://localz.events/e/build-a-claw-bangalore-245049",
+   "note": "hands-on build day"
   },
   {
    "id": "blr-devquest",
@@ -221,7 +252,20 @@
    "venue": "CMR University, Bengaluru",
    "url": "https://techsnap.in/hackathons/devquest-cmr-university-hackathon-27052771",
    "note": "students only · ₹2L pool · apply by 10 Jan",
-   "deadline": "2027-01-10T23:59:00+05:30"
+   "deadline": "2027-01-10T23:59:00+05:30",
+   "category": "hackathon"
+  },
+  {
+   "id": "hc-robotics-showcase",
+   "title": "The Hardware Club Bangalore — Robotics & Physical AI Showcase 2.0",
+   "kind": "meetup",
+   "category": "robotics",
+   "mode": "blr",
+   "start": "2027-01-23T10:00:00+05:30",
+   "end": "2027-01-23T13:00:00+05:30",
+   "venue": "Bengaluru, address on registration",
+   "url": "https://luma.com/m6u8eurk",
+   "note": "robots, drones, edge AI demos · register for the address"
   },
   {
    "id": "blr-dastaan",
@@ -232,7 +276,20 @@
    "end": "2027-01-31T22:00:00+05:30",
    "venue": "Amrita School of Engineering",
    "url": "https://dastaan.amrita.edu/",
-   "note": "three-day tech and culture fest"
+   "note": "three-day tech and culture fest",
+   "category": "conference"
+  },
+  {
+   "id": "blr-inception-robotics",
+   "title": "Inception III — The Renaissance of Robotics",
+   "kind": "hackathon",
+   "category": "robotics",
+   "mode": "blr",
+   "start": "2027-02-05T00:00:00+05:30",
+   "end": "2027-02-19T23:59:00+05:30",
+   "venue": "online build, demo day in Bengaluru",
+   "url": "https://thelaunchd.com/events/inception/hackathon-3",
+   "note": "two weeks online · demo day in Bengaluru"
   },
   {
    "id": "blr-inceptrix",
@@ -244,7 +301,58 @@
    "venue": "Jain University, Bengaluru",
    "url": "https://inceptrix.in/",
    "note": "students only · ₹2.5L pool · register by 24 Dec",
-   "deadline": "2026-12-24T17:00:00+05:30"
+   "deadline": "2026-12-24T17:00:00+05:30",
+   "category": "hackathon"
+  },
+  {
+   "id": "blr-drone-expo",
+   "title": "Drone Expo & Conference 2027",
+   "kind": "expo",
+   "category": "robotics",
+   "mode": "blr",
+   "start": "2027-04-16T09:00:00+05:30",
+   "end": "2027-04-17T18:00:00+05:30",
+   "venue": "BIEC, Bengaluru",
+   "url": "https://droneexpo.in/",
+   "note": "drones, UAV hardware, industry"
+  },
+  {
+   "id": "on-hackster-junk-drawer",
+   "title": "Hackster Junk Drawer Competition",
+   "kind": "competition",
+   "category": "hardware",
+   "mode": "online",
+   "start": "2026-12-10T00:00:00+05:30",
+   "end": "2027-01-11T13:29:00+05:30",
+   "venue": "online",
+   "url": "https://www.hackster.io/contests/junkdrawer26",
+   "note": "$1,000+ prizes · ship the half-built thing · ends 11 Jan",
+   "deadline": "2027-01-11T13:29:00+05:30"
+  },
+  {
+   "id": "on-hackster-emotion",
+   "title": "Hackster Emotion in Motion (Renesas + Arduino)",
+   "kind": "competition",
+   "category": "hardware",
+   "mode": "online",
+   "start": "2026-12-20T00:00:00+05:30",
+   "end": "2027-06-27T12:29:00+05:30",
+   "venue": "online",
+   "url": "https://www.hackster.io/contests/emotion-in-motion",
+   "note": "$14K+ prizes · UNO R4 / RA4M1 builds"
+  },
+  {
+   "id": "on-make-with-makey",
+   "title": "Make with Makey — Online Build Sprint",
+   "kind": "build sprint",
+   "category": "hardware",
+   "mode": "online",
+   "start": "2026-12-21T00:00:00+05:30",
+   "end": "2027-01-20T23:59:00+05:30",
+   "venue": "online",
+   "url": "https://makerfaire.in/makewithmakey",
+   "note": "free · one build a week · Pico prizes · ends 20 Jan",
+   "deadline": "2027-01-20T23:59:00+05:30"
   },
   {
    "id": "on-mlh-ghw",
@@ -255,7 +363,21 @@
    "end": "2027-01-16T00:00:00+05:30",
    "venue": "online",
    "url": "https://ghw.mlh.com/events/beginners-week2",
-   "note": "free · week-long"
+   "note": "free · week-long",
+   "category": "meetup"
+  },
+  {
+   "id": "on-ingenium-hardware",
+   "title": "Ingenium PRAGYAN'27 — Hardware Hackathon",
+   "kind": "hackathon",
+   "category": "hardware",
+   "mode": "online",
+   "start": "2027-01-18T00:00:00+05:30",
+   "end": "2027-02-21T23:59:00+05:30",
+   "venue": "online",
+   "url": "https://techsnap.in/hackathons/ingenium-pragyan-27-hardware-hackathon-1583852b",
+   "note": "₹1.5L prizes · register by 31 Dec",
+   "deadline": "2026-12-31T23:59:00+05:30"
   },
   {
    "id": "on-beyond-prompt",
@@ -266,7 +388,8 @@
    "end": "2027-01-25T05:30:00+05:30",
    "venue": "online",
    "url": "https://www.fundexglobal.vc/hackathon",
-   "note": "48 hours · free"
+   "note": "48 hours · free",
+   "category": "hackathon"
   },
   {
    "id": "on-sunnyhacks",
@@ -277,7 +400,8 @@
    "end": "2027-02-01T12:15:00+05:30",
    "venue": "online",
    "url": "https://sunnyhacks-jan-2027.devpost.com/",
-   "note": "free · student hackathon"
+   "note": "free · student hackathon",
+   "category": "hackathon"
   }
  ]
 }
