@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-23T11:16:40+05:30",
+ "updated": "2026-12-23T11:18:38+05:30",
  "events": [
   {
    "id": "luma-zojyqlj3",
@@ -316,19 +316,6 @@
    "note": "two weeks online · demo day in Bengaluru"
   },
   {
-   "id": "blr-inceptrix",
-   "title": "Inceptrix 3.0 — 24-hour Hackathon",
-   "kind": "hackathon",
-   "mode": "blr",
-   "start": "2027-02-19T09:00:00+05:30",
-   "end": "2027-02-20T21:00:00+05:30",
-   "venue": "Jain University, Bengaluru",
-   "url": "https://inceptrix.in/",
-   "note": "students only · ₹2.5L pool · register by 24 Dec",
-   "deadline": "2026-12-24T17:00:00+05:30",
-   "category": "hackathon"
-  },
-  {
    "id": "blr-drone-expo",
    "title": "Drone Expo & Conference 2027",
    "kind": "expo",
@@ -391,19 +378,6 @@
    "category": "meetup"
   },
   {
-   "id": "on-ingenium-hardware",
-   "title": "Ingenium PRAGYAN'27 — Hardware Hackathon",
-   "kind": "hackathon",
-   "category": "hardware",
-   "mode": "online",
-   "start": "2027-01-18T00:00:00+05:30",
-   "end": "2027-02-21T23:59:00+05:30",
-   "venue": "online",
-   "url": "https://techsnap.in/hackathons/ingenium-pragyan-27-hardware-hackathon-1583852b",
-   "note": "₹1.5L prizes · register by 31 Dec",
-   "deadline": "2026-12-31T23:59:00+05:30"
-  },
-  {
    "id": "on-beyond-prompt",
    "title": "Beyond the Prompt 2027",
    "kind": "hackathon",
@@ -413,18 +387,6 @@
    "venue": "online",
    "url": "https://www.fundexglobal.vc/hackathon",
    "note": "48 hours · free",
-   "category": "hackathon"
-  },
-  {
-   "id": "on-sunnyhacks",
-   "title": "SunnyHacks Jan 2027",
-   "kind": "hackathon",
-   "mode": "online",
-   "start": "2027-01-25T22:30:00+05:30",
-   "end": "2027-02-01T12:15:00+05:30",
-   "venue": "online",
-   "url": "https://sunnyhacks-jan-2027.devpost.com/",
-   "note": "free · student hackathon",
    "category": "hackathon"
   }
  ]
