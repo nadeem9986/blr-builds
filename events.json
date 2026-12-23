@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-23T07:10:24+05:30",
+ "updated": "2026-12-23T07:42:08+05:30",
  "events": [
   {
    "id": "luma-zojyqlj3",
@@ -13,6 +13,19 @@
    "url": "https://luma.com/zojyqlj3",
    "note": "",
    "category": "hardware"
+  },
+  {
+   "id": "blr-robotic-colloquium",
+   "title": "The Robotic Colloquium (Armature AI Labs)",
+   "kind": "paper reading",
+   "category": "robotics",
+   "mode": "blr",
+   "start": "2026-12-24T18:30:00+05:30",
+   "end": "2026-12-24T20:00:00+05:30",
+   "venue": "XP Robotics, Bengaluru + Zoom",
+   "url": "https://luma.com/5msj9ijs",
+   "note": "weekly · free · robotics and embodied-intelligence papers · Zoom option",
+   "recurring": "weekly"
   },
   {
    "id": "luma-qvw5kzkx",
@@ -169,6 +182,19 @@
    "url": "https://luma.com/d74xiz76",
    "note": "",
    "category": "meetup"
+  },
+  {
+   "id": "blr-hack-with-bangalore",
+   "title": "Hack With Bangalore 5.0",
+   "kind": "hackathon",
+   "category": "hackathon",
+   "mode": "blr",
+   "start": "2027-01-05T09:00:00+05:30",
+   "end": "2027-01-05T17:00:00+05:30",
+   "venue": "Microsoft Office, Bengaluru",
+   "url": "https://internshala.com/competitions/hack-with-bangalore-5-0/",
+   "note": "free · teams of 2-6 · internships and PPOs · register by 31 Dec",
+   "deadline": "2026-12-31T23:59:00+05:30"
   },
   {
    "id": "luma-ealp27if",
