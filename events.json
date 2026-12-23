@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-23T07:42:08+05:30",
+ "updated": "2026-12-23T11:16:40+05:30",
  "events": [
   {
    "id": "luma-zojyqlj3",
@@ -24,8 +24,7 @@
    "end": "2026-12-24T20:00:00+05:30",
    "venue": "XP Robotics, Bengaluru + Zoom",
    "url": "https://luma.com/5msj9ijs",
-   "note": "weekly · free · robotics and embodied-intelligence papers · Zoom option",
-   "recurring": "weekly"
+   "note": "weekly series · robotics and embodied-intelligence papers · Zoom option · this RSVP is for the 24 Dec session"
   },
   {
    "id": "luma-qvw5kzkx",
@@ -201,22 +200,10 @@
    "title": "Panasonic IGNITION Connect - In person meeting with Panasonic team | Bengaluru",
    "kind": "meetup",
    "mode": "blr",
-   "start": "2027-01-07T16:00:00.000+05:30",
-   "end": "2027-01-07T17:30:00.000+05:30",
+   "start": "2027-01-07T15:30:00.000+05:30",
+   "end": "2027-01-07T18:00:00.000+05:30",
    "venue": "Bengaluru",
    "url": "https://luma.com/ealp27if",
-   "note": "",
-   "category": "meetup"
-  },
-  {
-   "id": "luma-wlip9tgs",
-   "title": "Bangalore to the Bay",
-   "kind": "meetup",
-   "mode": "blr",
-   "start": "2027-01-07T18:00:00.000+05:30",
-   "end": "2027-01-07T21:00:00.000+05:30",
-   "venue": "Bengaluru",
-   "url": "https://luma.com/wlip9tgs",
    "note": "",
    "category": "meetup"
   },
@@ -257,6 +244,18 @@
    "category": "meetup"
   },
   {
+   "id": "luma-staaake-8hw0",
+   "title": "Side Quest: Bengaluru's Top Founders & Builders — Reverse Network Meet",
+   "kind": "meetup",
+   "mode": "blr",
+   "start": "2027-01-08T19:00:00.000+05:30",
+   "end": "2027-01-08T20:00:00.000+05:30",
+   "venue": "Bengaluru",
+   "url": "https://luma.com/staaake-8hw0",
+   "note": "",
+   "category": "meetup"
+  },
+  {
    "id": "blr-build-a-claw",
    "title": "Build-A-Claw: Bangalore",
    "kind": "build jam",
@@ -279,19 +278,6 @@
    "venue": "Indiranagar, Bengaluru (location after RSVP)",
    "url": "https://luru.life/e/harnessing-physical-ai-and-ai-agents/2027-01-16",
    "note": "free · 40 seats · SO-101 robot arms · no experience needed"
-  },
-  {
-   "id": "blr-devquest",
-   "title": "DevQuest — CMR University Hackathon",
-   "kind": "hackathon",
-   "mode": "blr",
-   "start": "2027-01-22T09:00:00+05:30",
-   "end": "2027-01-23T23:59:00+05:30",
-   "venue": "CMR University, Bengaluru",
-   "url": "https://techsnap.in/hackathons/devquest-cmr-university-hackathon-27052771",
-   "note": "students only · ₹2L pool · apply by 10 Jan",
-   "deadline": "2027-01-10T23:59:00+05:30",
-   "category": "hackathon"
   },
   {
    "id": "hc-robotics-showcase",
