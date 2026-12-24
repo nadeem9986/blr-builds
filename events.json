@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-23T11:18:38+05:30",
+ "updated": "2026-12-24T07:07:24+05:30",
  "events": [
   {
    "id": "luma-zojyqlj3",
@@ -252,6 +252,18 @@
    "end": "2027-01-08T20:00:00.000+05:30",
    "venue": "Bengaluru",
    "url": "https://luma.com/staaake-8hw0",
+   "note": "",
+   "category": "meetup"
+  },
+  {
+   "id": "luma-h69gqmg7",
+   "title": "Reality Check: Pitch Your Idea to 10 Real People [D2C Edition]",
+   "kind": "meetup",
+   "mode": "blr",
+   "start": "2027-01-09T10:30:00.000+05:30",
+   "end": "2027-01-09T13:30:00.000+05:30",
+   "venue": "Bengaluru",
+   "url": "https://luma.com/h69gqmg7",
    "note": "",
    "category": "meetup"
   },
