@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-24T07:07:24+05:30",
+ "updated": "2026-12-24T07:56:21+05:30",
  "events": [
   {
    "id": "luma-zojyqlj3",
@@ -256,6 +256,18 @@
    "category": "meetup"
   },
   {
+   "id": "blr-bruno-hackathon",
+   "title": "Bruno Product Hackathon 2027",
+   "kind": "hackathon",
+   "category": "hackathon",
+   "mode": "blr",
+   "start": "2027-01-09T10:00:00+05:30",
+   "end": "2027-01-09T20:00:00+05:30",
+   "venue": "Bruno office, Roopena Agrahara, Bengaluru",
+   "url": "https://luma.com/6wjswjqu",
+   "note": "₹1.35L pool · prototype + demo video, top 10 present live · application-based"
+  },
+  {
    "id": "luma-h69gqmg7",
    "title": "Reality Check: Pitch Your Idea to 10 Real People [D2C Edition]",
    "kind": "meetup",
@@ -338,6 +350,19 @@
    "venue": "BIEC, Bengaluru",
    "url": "https://droneexpo.in/",
    "note": "drones, UAV hardware, industry"
+  },
+  {
+   "id": "on-circuitdigest-iot",
+   "title": "CircuitDigest IoT & AI Inference Design Challenge 2026",
+   "kind": "competition",
+   "category": "hardware",
+   "mode": "online",
+   "start": "2026-10-01T00:00:00+05:30",
+   "end": "2027-01-31T23:59:00+05:30",
+   "venue": "online",
+   "url": "https://circuitdigest.com/contest/iot-ai-inference-design-challenge-2026/",
+   "note": "₹7L pool · free DigiKey hardware for the top 60 ideas · submit your idea by 30 Dec",
+   "deadline": "2026-12-30T23:59:00+05:30"
   },
   {
    "id": "on-hackster-junk-drawer",
