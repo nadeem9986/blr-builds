@@ -1,19 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-24T08:00:20+05:30",
+ "updated": "2026-12-24T18:52:53+05:30",
  "events": [
-  {
-   "id": "luma-zojyqlj3",
-   "title": "Curiosity Build:A LaserCube Build Jam",
-   "kind": "build jam",
-   "mode": "blr",
-   "start": "2026-12-24T15:30:00.000+05:30",
-   "end": "2026-12-24T17:30:00.000+05:30",
-   "venue": "Head Office - Param Innovation, Bengaluru",
-   "url": "https://luma.com/zojyqlj3",
-   "note": "",
-   "category": "hardware"
-  },
   {
    "id": "blr-robotic-colloquium",
    "title": "The Robotic Colloquium (Armature AI Labs)",
@@ -25,18 +13,6 @@
    "venue": "XP Robotics, Bengaluru + Zoom",
    "url": "https://luma.com/5msj9ijs",
    "note": "weekly series · robotics and embodied-intelligence papers · Zoom option · this RSVP is for the 24 Dec session"
-  },
-  {
-   "id": "blr-builders-day-out",
-   "title": "The Builders' Day Out (AWS UG x JS Lovers)",
-   "kind": "meetup",
-   "category": "meetup",
-   "mode": "blr",
-   "start": "2026-12-26T08:00:00+05:30",
-   "end": "2026-12-26T10:30:00+05:30",
-   "venue": "Cubbon Park, Gate 1",
-   "url": "https://luma.com/6bm9qxrq",
-   "note": "free · approval · outdoor community morning, no talks"
   },
   {
    "id": "luma-qvw5kzkx",
@@ -83,7 +59,7 @@
    "end": "2026-12-26T20:00:00.000+05:30",
    "venue": "UrbanVault HSR Layout 477, Bengaluru",
    "url": "https://luma.com/8biksnmo",
-   "note": "",
+   "note": "free · founders demo live products · UrbanVault 477, HSR Layout",
    "category": "meetup"
   },
   {
@@ -95,7 +71,7 @@
    "end": "2026-12-26T20:00:00.000+05:30",
    "venue": "Founder Startup House Bangalore, Bengaluru",
    "url": "https://luma.com/va32ttxh",
-   "note": "",
+   "note": "free · founders demo live products · Founder Startup House, 7th Block Koramangala",
    "category": "meetup"
   },
   {
@@ -165,11 +141,11 @@
    "category": "meetup",
    "mode": "blr",
    "start": "2026-12-27T17:00:00+05:30",
-   "end": "2026-12-27T20:30:00+05:30",
+   "end": "2026-12-27T19:30:00+05:30",
    "venue": "Bengaluru (address on approval)",
    "url": "https://luma.com/fedvfkyn",
-   "note": "in-person seats full · free virtual on X Space · sign-up closes 26 Dec 11:59 PM",
-   "deadline": "2026-12-26T23:59:00+05:30"
+   "note": "in-person sold out · free virtual on X only · sign-up closes 27 Dec 11:59 PM",
+   "deadline": "2026-12-27T23:59:00+05:30"
   },
   {
    "id": "luma-4nay4zk2",
@@ -337,6 +313,18 @@
    "end": "2027-01-09T13:30:00.000+05:30",
    "venue": "Bengaluru",
    "url": "https://luma.com/h69gqmg7",
+   "note": "",
+   "category": "meetup"
+  },
+  {
+   "id": "luma-z1z7suq0",
+   "title": "Founders & Investors Xplore (FIX) by CEDAT",
+   "kind": "meetup",
+   "mode": "blr",
+   "start": "2027-01-09T15:00:00.000+05:30",
+   "end": "2027-01-09T18:00:00.000+05:30",
+   "venue": "Kaarya Shared Workspaces, Bengaluru",
+   "url": "https://luma.com/z1z7suq0",
    "note": "",
    "category": "meetup"
   },
