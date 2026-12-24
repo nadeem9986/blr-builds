@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-24T07:56:21+05:30",
+ "updated": "2026-12-24T08:00:20+05:30",
  "events": [
   {
    "id": "luma-zojyqlj3",
@@ -27,6 +27,18 @@
    "note": "weekly series · robotics and embodied-intelligence papers · Zoom option · this RSVP is for the 24 Dec session"
   },
   {
+   "id": "blr-builders-day-out",
+   "title": "The Builders' Day Out (AWS UG x JS Lovers)",
+   "kind": "meetup",
+   "category": "meetup",
+   "mode": "blr",
+   "start": "2026-12-26T08:00:00+05:30",
+   "end": "2026-12-26T10:30:00+05:30",
+   "venue": "Cubbon Park, Gate 1",
+   "url": "https://luma.com/6bm9qxrq",
+   "note": "free · approval · outdoor community morning, no talks"
+  },
+  {
    "id": "luma-qvw5kzkx",
    "title": "Startup Conclave 2026 - Global Accelerator Vision Summit (GAVS)",
    "kind": "conference",
@@ -37,6 +49,18 @@
    "url": "https://luma.com/qvw5kzkx",
    "note": "",
    "category": "conference"
+  },
+  {
+   "id": "blr-ai-career-lab",
+   "title": "AI Career Lab by TENCYS",
+   "kind": "build lab",
+   "category": "meetup",
+   "mode": "blr",
+   "start": "2026-12-26T14:00:00+05:30",
+   "end": "2026-12-26T18:00:00+05:30",
+   "venue": "Whitefield, Bengaluru (venue on approval)",
+   "url": "https://luma.com/08600dng",
+   "note": "free · invite only, 24 seats · needs an active Claude Pro account"
   },
   {
    "id": "luma-dja0l68j",
@@ -87,6 +111,30 @@
    "category": "meetup"
   },
   {
+   "id": "blr-shots-taskies",
+   "title": "Shots by Taskies 4.0",
+   "kind": "meetup",
+   "category": "meetup",
+   "mode": "blr",
+   "start": "2026-12-26T18:30:00+05:30",
+   "end": "2026-12-26T20:30:00+05:30",
+   "venue": "Brookefield, Bengaluru",
+   "url": "https://luma.com/dmzwtvqc",
+   "note": "free · approval · live coding · they are hiring, ₹20k stipend"
+  },
+  {
+   "id": "blr-oss-social",
+   "title": "Open Source Contribution Social",
+   "kind": "meetup",
+   "category": "meetup",
+   "mode": "blr",
+   "start": "2026-12-27T11:00:00+05:30",
+   "end": "2026-12-27T13:00:00+05:30",
+   "venue": "Bengaluru (venue not yet confirmed)",
+   "url": "https://luma.com/13x30mvk",
+   "note": "free · approval · proposed event, organiser has not confirmed a venue"
+  },
+  {
    "id": "luma-l218pc0s",
    "title": "eChai's Startup Open House in Bengaluru",
    "kind": "meetup",
@@ -109,6 +157,19 @@
    "url": "https://luma.com/do7pxl1c",
    "note": "",
    "category": "conference"
+  },
+  {
+   "id": "blr-grok-meetup",
+   "title": "Grok Meetup #Bengaluru",
+   "kind": "meetup",
+   "category": "meetup",
+   "mode": "blr",
+   "start": "2026-12-27T17:00:00+05:30",
+   "end": "2026-12-27T20:30:00+05:30",
+   "venue": "Bengaluru (address on approval)",
+   "url": "https://luma.com/fedvfkyn",
+   "note": "in-person seats full · free virtual on X Space · sign-up closes 26 Dec 11:59 PM",
+   "deadline": "2026-12-26T23:59:00+05:30"
   },
   {
    "id": "luma-4nay4zk2",
@@ -280,18 +341,6 @@
    "category": "meetup"
   },
   {
-   "id": "blr-build-a-claw",
-   "title": "Build-A-Claw: Bangalore",
-   "kind": "build jam",
-   "category": "hardware",
-   "mode": "blr",
-   "start": "2027-01-13T08:30:00+05:30",
-   "end": "2027-01-13T17:00:00+05:30",
-   "venue": "Bengaluru",
-   "url": "https://localz.events/e/build-a-claw-bangalore-245049",
-   "note": "hands-on build day"
-  },
-  {
    "id": "blr-physical-ai-agents",
    "title": "Harnessing Physical AI & AI Agents",
    "kind": "hands-on lab",
@@ -314,6 +363,18 @@
    "venue": "Bengaluru, address on registration",
    "url": "https://luma.com/m6u8eurk",
    "note": "robots, drones, edge AI demos · register for the address"
+  },
+  {
+   "id": "luma-Moss-Inference-Hackathon-BLR",
+   "title": "Moss Inference Hackathon (Bengaluru)",
+   "kind": "hackathon",
+   "category": "hackathon",
+   "mode": "blr",
+   "start": "2027-01-24T11:00:00+05:30",
+   "end": "2027-01-24T17:00:00+05:30",
+   "venue": "AI House, Bengaluru",
+   "url": "https://luma.com/Moss-Inference-Hackathon-BLR",
+   "note": "free · approval · ₹50k pool · online sprint already running since 5 Dec"
   },
   {
    "id": "blr-dastaan",
@@ -363,6 +424,58 @@
    "url": "https://circuitdigest.com/contest/iot-ai-inference-design-challenge-2026/",
    "note": "₹7L pool · free DigiKey hardware for the top 60 ideas · submit your idea by 30 Dec",
    "deadline": "2026-12-30T23:59:00+05:30"
+  },
+  {
+   "id": "on-aicd-2027",
+   "title": "AICD Global Hackathon 2027",
+   "kind": "hackathon",
+   "category": "hackathon",
+   "mode": "online",
+   "start": "2026-12-01T00:00:00+05:30",
+   "end": "2027-01-06T04:29:00+05:30",
+   "venue": "online",
+   "url": "https://aicommunitydays.ai/hackathon",
+   "note": "free · teams of 2-5 · India round · applications close 5 Jan 23:59 Paris time",
+   "deadline": "2027-01-06T04:29:00+05:30"
+  },
+  {
+   "id": "on-twilio-voice",
+   "title": "Twilio Voice AI Hackathon",
+   "kind": "hackathon",
+   "category": "hackathon",
+   "mode": "online",
+   "start": "2026-12-01T00:00:00+05:30",
+   "end": "2027-01-26T06:30:00+05:30",
+   "venue": "online",
+   "url": "https://twilio.devpost.com/",
+   "note": "$30,000 in prizes · closes 25 Jan 5 PM PST",
+   "deadline": "2027-01-26T06:30:00+05:30"
+  },
+  {
+   "id": "on-jlceda-hardware",
+   "title": "JLCEDA AI Hardware Tooling Contest",
+   "kind": "competition",
+   "category": "hardware",
+   "mode": "online",
+   "start": "2026-12-03T00:00:00+05:30",
+   "end": "2027-02-12T23:59:00+05:30",
+   "venue": "online",
+   "url": "https://oshwhub.com/activities/ai-hardware-tool-ecosystem",
+   "note": "Chinese-language platform (oshwhub) · PCB and hardware tooling · awards in China",
+   "deadline": "2027-02-12T23:59:00+05:30"
+  },
+  {
+   "id": "on-aws-amplify",
+   "title": "Amplify Your Ideas by AWS",
+   "kind": "hackathon",
+   "category": "hackathon",
+   "mode": "online",
+   "start": "2026-12-07T00:00:00+05:30",
+   "end": "2027-01-16T13:29:00+05:30",
+   "venue": "online",
+   "url": "https://builder.aws.com/build/hackathons/f6996585-e410-3e91-911c-cffaf779e7ae/amplify-your-ideas",
+   "note": "$100,000 in prizes · India eligibility not stated, check before you build",
+   "deadline": "2027-01-16T13:29:00+05:30"
   },
   {
    "id": "on-hackster-junk-drawer",
@@ -425,6 +538,32 @@
    "url": "https://www.fundexglobal.vc/hackathon",
    "note": "48 hours · free",
    "category": "hackathon"
+  },
+  {
+   "id": "on-developerweek-2027",
+   "title": "DeveloperWeek 2027 Hackathon",
+   "kind": "hackathon",
+   "category": "hackathon",
+   "mode": "online",
+   "start": "2027-01-25T00:00:00+05:30",
+   "end": "2027-02-12T23:30:00+05:30",
+   "venue": "online, plus Santa Clara in person",
+   "url": "https://developerweek-2027-hackathon.devpost.com/",
+   "note": "$13,000 in prizes · closes 11 Feb 10 AM PT",
+   "deadline": "2027-02-12T23:30:00+05:30"
+  },
+  {
+   "id": "on-foss-hack-2027",
+   "title": "FOSS Hack 2027",
+   "kind": "hackathon",
+   "category": "hackathon",
+   "mode": "online",
+   "start": "2027-02-01T00:00:00+05:30",
+   "end": "2027-02-28T23:59:00+05:30",
+   "venue": "online, with localhost venues",
+   "url": "https://forum.fossunited.org/t/foss-hack-2027-is-coming-in-february-2027/9757",
+   "note": "open to Indian nationals · registrations open 15 Jan · month-long, teams of 1-4",
+   "deadline": "2027-02-15T23:59:00+05:30"
   }
  ]
 }
