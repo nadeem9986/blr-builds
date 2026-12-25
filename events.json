@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-25T06:44:24+05:30",
+ "updated": "2026-12-25T07:53:10+05:30",
  "events": [
   {
    "id": "luma-qvw5kzkx",
@@ -329,6 +329,18 @@
    "category": "meetup"
   },
   {
+   "id": "blr-open-terminal-workshop",
+   "title": "Open Terminal Bengaluru: Pre-Hackathon Workshop (Quad AI x ELECCIO)",
+   "kind": "workshop",
+   "category": "hackathon",
+   "mode": "blr",
+   "start": "2027-01-16T10:00:00+05:30",
+   "end": "2027-01-16T13:00:00+05:30",
+   "venue": "Quad AI, HSR Layout, Bengaluru",
+   "url": "https://luma.com/g95x09fh",
+   "note": "free · no approval · certificates for a submitted prototype · prep for Open Terminal, whose hackathon is Fri 5 Mar at Microsoft, a working day"
+  },
+  {
    "id": "blr-physical-ai-agents",
    "title": "Harnessing Physical AI & AI Agents",
    "kind": "hands-on lab",
@@ -387,6 +399,18 @@
    "venue": "online build, demo day in Bengaluru",
    "url": "https://thelaunchd.com/events/inception/hackathon-3",
    "note": "two weeks online · demo day in Bengaluru"
+  },
+  {
+   "id": "blr-open-terminal-main",
+   "title": "Open Terminal Bengaluru (8-hour hackathon)",
+   "kind": "hackathon",
+   "category": "hackathon",
+   "mode": "blr",
+   "start": "2027-03-05T09:00:00+05:30",
+   "end": "2027-03-05T17:00:00+05:30",
+   "venue": "Microsoft office, Bengaluru",
+   "url": "https://luma.com/g95x09fh",
+   "note": "₹1L prize pool · free, teams of 2-4 · on a working day (Friday) · shortlisted on a working prototype"
   },
   {
    "id": "blr-drone-expo",
