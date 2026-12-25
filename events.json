@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-25T07:53:10+05:30",
+ "updated": "2026-12-25T07:59:08+05:30",
  "events": [
   {
    "id": "luma-qvw5kzkx",
@@ -526,6 +526,19 @@
    "url": "https://makerfaire.in/makewithmakey",
    "note": "free · one build a week · Pico prizes · ends 20 Jan",
    "deadline": "2027-01-20T23:59:00+05:30"
+  },
+  {
+   "id": "on-contextcon",
+   "title": "ContextCon: Remember Everything (YugabyteDB)",
+   "kind": "hackathon",
+   "category": "hackathon",
+   "mode": "online",
+   "start": "2026-12-25T00:00:00+05:30",
+   "end": "2027-01-17T23:00:00+05:30",
+   "venue": "online, worldwide",
+   "url": "https://www.hackerearth.com/community/challenges/hackathon/contextcon-remember-everything/",
+   "note": "free · teams of 1-4 · $10,000 pool · submissions close 17 Jan 11 pm IST",
+   "deadline": "2027-01-17T23:00:00+05:30"
   },
   {
    "id": "on-mlh-ghw",
