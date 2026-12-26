@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-26T06:55:30+05:30",
+ "updated": "2026-12-26T07:56:32+05:30",
  "events": [
   {
    "id": "luma-qvw5kzkx",
@@ -539,6 +539,18 @@
    "url": "https://ghw.mlh.com/events/beginners-week2",
    "note": "free · week-long",
    "category": "meetup"
+  },
+  {
+   "id": "on-nyse-wired-physical-ai",
+   "title": "NYSE Wired Physical AI Hackathon (Starfield Labs)",
+   "kind": "hackathon",
+   "category": "robotics",
+   "mode": "online",
+   "start": "2027-01-10T00:00:00+05:30",
+   "end": "2027-01-10T23:59:00+05:30",
+   "venue": "dates TBA",
+   "url": "https://starfieldlabs.ai/ai-hackathons/nyse-wired-physical-ai-hackathon",
+   "note": "dates announced 10 Jan 2027 · registration open now · online and global · physical AI judged on real robot jobs · 156 builders / 37 teams in · non-students welcome · no fee stated"
   },
   {
    "id": "on-beyond-prompt",
