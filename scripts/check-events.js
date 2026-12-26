@@ -1,0 +1,97 @@
+#!/usr/bin/env node
+'use strict';
+
+/**
+ * Checks the bundled event list before it is published.
+ *
+ * events.json is rewritten by the 7 AM scan, so the mistakes that reach the
+ * widget are the ones a generator makes: a naive timestamp the widget reads in
+ * the phone's zone, an id that repeats so a slot is lost, an end before its
+ * start, or a list where every event has already ended and the widget goes blank.
+ *
+ *   node scripts/check-events.js [path]
+ *
+ * Exit 0 when the list can be shipped, 1 with one line per problem otherwise.
+ */
+
+const fs = require('fs');
+const path = require('path');
+
+const OFFSET = /(?:Z|[+-]\d\d:\d\d)$/;
+const MODES = new Set(['blr', 'online']);
+
+function check(list, now) {
+  const problems = [];
+  const fail = (message) => problems.push(message);
+
+  if (!list || typeof list !== 'object' || Array.isArray(list)) {
+    fail('the file is not an object with updated, version and events');
+    return problems;
+  }
+  if (typeof list.updated !== 'string' || !OFFSET.test(list.updated) || Number.isNaN(Date.parse(list.updated))) {
+    fail(`updated must be a timestamp with a zone offset, got ${JSON.stringify(list.updated)}`);
+  }
+  if (!Array.isArray(list.events) || !list.events.length) {
+    fail('events must be a non-empty array');
+    return problems;
+  }
+
+  const seen = new Map();
+  let live = 0;
+
+  list.events.forEach((event, index) => {
+    const where = event && event.id ? event.id : `events[${index}]`;
+    if (!event || typeof event !== 'object') {
+      fail(`${where}: not an object`);
+      return;
+    }
+    if (typeof event.id !== 'string' || !event.id.trim()) fail(`${where}: no id`);
+    else if (seen.has(event.id)) fail(`${where}: id repeats, first used at events[${seen.get(event.id)}]`);
+    else seen.set(event.id, index);
+
+    if (typeof event.title !== 'string' || !event.title.trim()) fail(`${where}: no title`);
+    if (!MODES.has(event.mode)) fail(`${where}: mode is ${JSON.stringify(event.mode)}, not blr or online`);
+    if (typeof event.url !== 'string' || !/^https?:\/\//.test(event.url)) fail(`${where}: url is not a link`);
+
+    const start = Date.parse(event.start);
+    const end = Date.parse(event.end);
+    if (typeof event.start !== 'string' || !OFFSET.test(event.start) || Number.isNaN(start)) {
+      fail(`${where}: start must be a timestamp with a zone offset, got ${JSON.stringify(event.start)}`);
+    }
+    if (typeof event.end !== 'string' || !OFFSET.test(event.end) || Number.isNaN(end)) {
+      fail(`${where}: end must be a timestamp with a zone offset, got ${JSON.stringify(event.end)}`);
+    }
+    if (!Number.isNaN(start) && !Number.isNaN(end) && end < start) fail(`${where}: ends before it starts`);
+
+    if (event.deadline !== undefined) {
+      if (typeof event.deadline !== 'string' || !OFFSET.test(event.deadline) || Number.isNaN(Date.parse(event.deadline))) {
+        fail(`${where}: deadline must be a timestamp with a zone offset, got ${JSON.stringify(event.deadline)}`);
+      }
+    }
+
+    if (!Number.isNaN(end) && end >= now) live += 1;
+  });
+
+  if (!live) fail('every event has already ended, so the widget would have nothing to show');
+  return problems;
+}
+
+if (require.main === module) {
+  const file = process.argv[2] || path.join(__dirname, '..', 'events.json');
+  let list;
+  try {
+    list = JSON.parse(fs.readFileSync(file, 'utf8'));
+  } catch (error) {
+    console.error(`${file}: ${error.message}`);
+    process.exit(1);
+  }
+  const problems = check(list, Date.now());
+  if (problems.length) {
+    problems.forEach((problem) => console.error(problem));
+    console.error(`\n${problems.length} problem(s) in ${file}`);
+    process.exit(1);
+  }
+  console.log(`${file}: ${list.events.length} events, all renderable`);
+}
+
+module.exports = { check };
