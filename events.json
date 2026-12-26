@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-25T07:59:08+05:30",
+ "updated": "2026-12-26T06:55:30+05:30",
  "events": [
   {
    "id": "luma-qvw5kzkx",
@@ -134,18 +134,6 @@
    "url": "https://luma.com/fedvfkyn",
    "note": "in-person sold out · free virtual on X only · sign-up closes 27 Dec 11:59 PM",
    "deadline": "2026-12-27T23:59:00+05:30"
-  },
-  {
-   "id": "luma-4nay4zk2",
-   "title": "Sandbox #12: Nights & Weekends",
-   "kind": "meetup",
-   "mode": "blr",
-   "start": "2026-12-27T20:00:00.000+05:30",
-   "end": "2026-12-27T22:30:00.000+05:30",
-   "venue": "Tapas Reading Cafe, Bengaluru",
-   "url": "https://luma.com/4nay4zk2",
-   "note": "",
-   "category": "meetup"
   },
   {
    "id": "luma-avhxlwpu",
@@ -317,14 +305,14 @@
    "category": "meetup"
   },
   {
-   "id": "luma-z1z7suq0",
-   "title": "Founders & Investors Xplore (FIX) by CEDAT",
+   "id": "luma-my1u7via",
+   "title": "Face Off Automation: Create Youtube Channel Hackathon",
    "kind": "meetup",
    "mode": "blr",
-   "start": "2027-01-09T15:00:00.000+05:30",
-   "end": "2027-01-09T18:00:00.000+05:30",
-   "venue": "Kaarya Shared Workspaces, Bengaluru",
-   "url": "https://luma.com/z1z7suq0",
+   "start": "2027-01-09T11:00:00.000+05:30",
+   "end": "2027-01-09T20:00:00.000+05:30",
+   "venue": "Bengaluru",
+   "url": "https://luma.com/my1u7via",
    "note": "",
    "category": "meetup"
   },
