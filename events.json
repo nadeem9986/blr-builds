@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-26T07:56:32+05:30",
+ "updated": "2026-12-27T07:07:43+05:30",
  "events": [
   {
    "id": "luma-qvw5kzkx",
@@ -13,78 +13,6 @@
    "url": "https://luma.com/qvw5kzkx",
    "note": "",
    "category": "conference"
-  },
-  {
-   "id": "blr-ai-career-lab",
-   "title": "AI Career Lab by TENCYS",
-   "kind": "build lab",
-   "category": "meetup",
-   "mode": "blr",
-   "start": "2026-12-26T14:00:00+05:30",
-   "end": "2026-12-26T18:00:00+05:30",
-   "venue": "Whitefield, Bengaluru (venue on approval)",
-   "url": "https://luma.com/08600dng",
-   "note": "free · invite only, 24 seats · needs an active Claude Pro account"
-  },
-  {
-   "id": "luma-dja0l68j",
-   "title": "Founders & Investors Xplore by CEDAT",
-   "kind": "meetup",
-   "mode": "blr",
-   "start": "2026-12-26T15:00:00.000+05:30",
-   "end": "2026-12-26T18:00:00.000+05:30",
-   "venue": "Kaarya Shared Workspaces, Bengaluru",
-   "url": "https://luma.com/dja0l68j",
-   "note": "",
-   "category": "meetup"
-  },
-  {
-   "id": "luma-8biksnmo",
-   "title": "eChai Startup Demo Day in Bengaluru : HSR Edition",
-   "kind": "meetup",
-   "mode": "blr",
-   "start": "2026-12-26T18:00:00.000+05:30",
-   "end": "2026-12-26T20:00:00.000+05:30",
-   "venue": "UrbanVault HSR Layout 477, Bengaluru",
-   "url": "https://luma.com/8biksnmo",
-   "note": "free · founders demo live products · UrbanVault 477, HSR Layout",
-   "category": "meetup"
-  },
-  {
-   "id": "luma-va32ttxh",
-   "title": "eChai Startup Demo Day in Bengaluru : Koramangala Edition",
-   "kind": "meetup",
-   "mode": "blr",
-   "start": "2026-12-26T18:00:00.000+05:30",
-   "end": "2026-12-26T20:00:00.000+05:30",
-   "venue": "Founder Startup House Bangalore, Bengaluru",
-   "url": "https://luma.com/va32ttxh",
-   "note": "free · founders demo live products · Founder Startup House, 7th Block Koramangala",
-   "category": "meetup"
-  },
-  {
-   "id": "luma-d4ee3sz2",
-   "title": "Evening with StartupFounders in HSR - Edition 03",
-   "kind": "meetup",
-   "mode": "blr",
-   "start": "2026-12-26T18:00:00.000+05:30",
-   "end": "2026-12-26T19:00:00.000+05:30",
-   "venue": "Bengaluru",
-   "url": "https://luma.com/d4ee3sz2",
-   "note": "",
-   "category": "meetup"
-  },
-  {
-   "id": "blr-shots-taskies",
-   "title": "Shots by Taskies 4.0",
-   "kind": "meetup",
-   "category": "meetup",
-   "mode": "blr",
-   "start": "2026-12-26T18:30:00+05:30",
-   "end": "2026-12-26T20:30:00+05:30",
-   "venue": "Brookefield, Bengaluru",
-   "url": "https://luma.com/dmzwtvqc",
-   "note": "free · approval · live coding · they are hiring, ₹20k stipend"
   },
   {
    "id": "blr-oss-social",
@@ -111,12 +39,24 @@
    "category": "meetup"
   },
   {
+   "id": "luma-yz0vxbmm",
+   "title": "Founders Talk",
+   "kind": "meetup",
+   "mode": "blr",
+   "start": "2026-12-27T14:00:00.000+05:30",
+   "end": "2026-12-27T18:00:00.000+05:30",
+   "venue": "Bengaluru",
+   "url": "https://luma.com/yz0vxbmm",
+   "note": "informal founders house meetup · address on registration · approval required",
+   "category": "meetup"
+  },
+  {
    "id": "luma-do7pxl1c",
    "title": "Junction: Exhibit day",
    "kind": "expo",
    "mode": "blr",
-   "start": "2026-12-27T13:00:00.000+05:30",
-   "end": "2026-12-27T19:00:00.000+05:30",
+   "start": "2026-12-27T14:00:00.000+05:30",
+   "end": "2026-12-27T18:00:00.000+05:30",
    "venue": "Bangalore International Centre, Bengaluru",
    "url": "https://luma.com/do7pxl1c",
    "note": "",
@@ -136,6 +76,18 @@
    "deadline": "2026-12-27T23:59:00+05:30"
   },
   {
+   "id": "luma-1lyovii0",
+   "title": "WINTER : OVERFLOW",
+   "kind": "competition",
+   "mode": "blr",
+   "start": "2026-12-28T10:00:00.000+05:30",
+   "end": "2026-12-29T10:00:00.000+05:30",
+   "venue": "East Point College of Engineering And Technology, Hirandahalli",
+   "url": "https://luma.com/1lyovii0",
+   "note": "free · individual · ₹45k HackerRank credits · year-end quiz comp",
+   "category": "hackathon"
+  },
+  {
    "id": "luma-avhxlwpu",
    "title": "Funda Meetup BLR",
    "kind": "meetup",
@@ -145,6 +97,18 @@
    "venue": "Bengaluru",
    "url": "https://luma.com/avhxlwpu",
    "note": "",
+   "category": "meetup"
+  },
+  {
+   "id": "luma-q4vlj14e",
+   "title": "Founders Dinner: The Kora Chapter",
+   "kind": "meetup",
+   "mode": "blr",
+   "start": "2026-12-28T19:00:00.000+05:30",
+   "end": "2026-12-28T21:00:00.000+05:30",
+   "venue": "Zo House Bangalore (Koramangala), Bengaluru",
+   "url": "https://luma.com/q4vlj14e",
+   "note": "₹1,299 · founders dinner at Zo House Koramangala · approval required",
    "category": "meetup"
   },
   {
@@ -314,6 +278,42 @@
    "venue": "Bengaluru",
    "url": "https://luma.com/my1u7via",
    "note": "",
+   "category": "meetup"
+  },
+  {
+   "id": "luma-z1z7suq0",
+   "title": "Founders & Investors Xplore (FIX) by CEDAT",
+   "kind": "meetup",
+   "mode": "blr",
+   "start": "2027-01-09T15:00:00.000+05:30",
+   "end": "2027-01-09T18:00:00.000+05:30",
+   "venue": "Kaarya Shared Workspaces, Bengaluru",
+   "url": "https://luma.com/z1z7suq0",
+   "note": "founders + investors · Kaarya Workspaces · approval required",
+   "category": "meetup"
+  },
+  {
+   "id": "luma-k48qt98p",
+   "title": "AWS Bengaluru Frontier Circle - A Deeptech VC-Startup Mixer",
+   "kind": "meetup",
+   "mode": "blr",
+   "start": "2027-01-11T17:00:00.000+05:30",
+   "end": "2027-01-11T22:00:00.000+05:30",
+   "venue": "Bengaluru",
+   "url": "https://luma.com/k48qt98p",
+   "note": "deeptech VC + startup mixer · address on registration · approval required",
+   "category": "meetup"
+  },
+  {
+   "id": "luma-zegs6ntx",
+   "title": "Founder Talks by CEDAT",
+   "kind": "meetup",
+   "mode": "blr",
+   "start": "2027-01-12T18:00:00.000+05:30",
+   "end": "2027-01-12T20:00:00.000+05:30",
+   "venue": "Adda space, Bengaluru",
+   "url": "https://luma.com/zegs6ntx",
+   "note": "founder stories, honest conversations · Adda space · approval required",
    "category": "meetup"
   },
   {
