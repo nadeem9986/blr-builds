@@ -19,6 +19,8 @@ const path = require('path');
 
 const OFFSET = /(?:Z|[+-]\d\d:\d\d)$/;
 const MODES = new Set(['blr', 'online']);
+// One daily refresh plus slack for a late scan.
+const STALE_HOURS = 26;
 
 function check(list, now) {
   const problems = [];
@@ -34,6 +36,15 @@ function check(list, now) {
   if (!Array.isArray(list.events) || !list.events.length) {
     fail('events must be a non-empty array');
     return problems;
+  }
+
+  // events.json is rewritten by the 7 AM scan. A list stamped more than a day ago means
+  // that scan has not run: the events in it may still be in the future, so every other
+  // check passes and the widget serves a stale calendar with no warning.
+  const stamped = Date.parse(list.updated);
+  if (!Number.isNaN(stamped) && now - stamped > STALE_HOURS * 3600 * 1000) {
+    const hours = Math.round((now - stamped) / 3600000);
+    fail(`updated is ${hours} hours old, so the daily scan has not refreshed this list`);
   }
 
   const seen = new Map();
