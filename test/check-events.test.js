@@ -39,6 +39,16 @@ test('a row that ended an hour before the refresh is still allowed', () => {
   assert.deepStrictEqual(check({ version: 1, updated: '2026-12-28T07:07:18+05:30', events: [event, morning] }, NOW), []);
 });
 
+test('a list whose version is missing or not a whole number is refused', () => {
+  for (const version of [undefined, null, '1', 0, 1.5]) {
+    const problems = check({ version, updated: '2026-12-28T07:07:18+05:30', events: [event] }, NOW);
+    assert.ok(
+      problems.some((p) => p.startsWith('version must be a whole number')),
+      `version ${JSON.stringify(version)} should be refused, got ${JSON.stringify(problems)}`
+    );
+  }
+});
+
 test('a timestamp with no zone is still refused before the age is considered', () => {
   const problems = check(list('2026-12-28T07:05:00'), NOW);
   assert.ok(problems.some((p) => /zone offset/.test(p)));
