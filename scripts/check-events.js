@@ -81,6 +81,12 @@ function check(list, now) {
     }
 
     if (!Number.isNaN(end) && end >= now) live += 1;
+    // The scan drops the events that have ended, so a list stamped at 07:07 should not
+    // carry one that finished before that. A single stale row among live ones used to
+    // pass every other check, and the widget showed an event that had already happened.
+    if (!Number.isNaN(end) && !Number.isNaN(stamped) && end < stamped - 3600000) {
+      fail(`${where}: ended before this list was refreshed (${event.end}), so the scan should have dropped it`);
+    }
   });
 
   if (!live) fail('every event has already ended, so the widget would have nothing to show');
