@@ -39,6 +39,13 @@ test('a row that ended an hour before the refresh is still allowed', () => {
   assert.deepStrictEqual(check({ version: 1, updated: '2026-12-28T07:07:18+05:30', events: [event, morning] }, NOW), []);
 });
 
+test('an event that ends when it starts is refused', () => {
+  const flat = { id: 'luma-flat', title: 'Zero length', mode: 'blr', url: 'https://luma.com/z', start: '2027-01-10T10:00:00+05:30', end: '2027-01-10T10:00:00+05:30' };
+  const problems = check({ version: 1, updated: '2026-12-28T07:07:18+05:30', events: [event, flat] }, NOW);
+  assert.strictEqual(problems.length, 1);
+  assert.match(problems[0], /no time range/);
+});
+
 test('a list whose version is missing or not a whole number is refused', () => {
   for (const version of [undefined, null, '1', 0, 1.5]) {
     const problems = check({ version, updated: '2026-12-28T07:07:18+05:30', events: [event] }, NOW);
