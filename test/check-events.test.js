@@ -27,6 +27,18 @@ test('a list from last week fails and names how old it is', () => {
   assert.match(problems[0], /194 hours old/);
 });
 
+test('a row that ended before the refresh is refused, even with a live one beside it', () => {
+  const stale = { id: 'luma-old', title: 'Two days ago', mode: 'blr', url: 'https://luma.com/b', start: '2026-12-26T19:00:00+05:30', end: '2026-12-26T21:00:00+05:30' };
+  const problems = check({ version: 1, updated: '2026-12-28T07:07:18+05:30', events: [event, stale] }, NOW);
+  assert.strictEqual(problems.length, 1);
+  assert.match(problems[0], /should have dropped it/);
+});
+
+test('a row that ended an hour before the refresh is still allowed', () => {
+  const morning = { id: 'luma-am', title: 'Ended this morning', mode: 'blr', url: 'https://luma.com/c', start: '2026-12-28T05:00:00+05:30', end: '2026-12-28T06:30:00+05:30' };
+  assert.deepStrictEqual(check({ version: 1, updated: '2026-12-28T07:07:18+05:30', events: [event, morning] }, NOW), []);
+});
+
 test('a timestamp with no zone is still refused before the age is considered', () => {
   const problems = check(list('2026-12-28T07:05:00'), NOW);
   assert.ok(problems.some((p) => /zone offset/.test(p)));
