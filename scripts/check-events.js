@@ -79,6 +79,11 @@ function check(list, now) {
       fail(`${where}: end must be a timestamp with a zone offset, got ${JSON.stringify(event.end)}`);
     }
     if (!Number.isNaN(start) && !Number.isNaN(end) && end < start) fail(`${where}: ends before it starts`);
+    // An event that ends in the minute it starts has no time range for the widget to show:
+    // it prints the same clock twice, which reads as a broken row rather than an instant.
+    else if (!Number.isNaN(start) && !Number.isNaN(end) && end === start) {
+      fail(`${where}: starts and ends at the same moment, so there is no time range to show`);
+    }
 
     if (event.deadline !== undefined) {
       if (typeof event.deadline !== 'string' || !OFFSET.test(event.deadline) || Number.isNaN(Date.parse(event.deadline))) {
