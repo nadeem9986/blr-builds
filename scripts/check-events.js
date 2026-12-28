@@ -30,6 +30,12 @@ function check(list, now) {
     fail('the file is not an object with updated, version and events');
     return problems;
   }
+  // The message above promises a version, and the widget reads it, but nothing checked it:
+  // a list with no version, or a version that is a string, passed every other check and
+  // shipped. A whole number from 1 is the only shape the widget can read.
+  if (!Number.isInteger(list.version) || list.version < 1) {
+    fail(`version must be a whole number of 1 or more, got ${JSON.stringify(list.version)}`);
+  }
   if (typeof list.updated !== 'string' || !OFFSET.test(list.updated) || Number.isNaN(Date.parse(list.updated))) {
     fail(`updated must be a timestamp with a zone offset, got ${JSON.stringify(list.updated)}`);
   }
