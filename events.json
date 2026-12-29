@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-28T07:07:18+05:30",
+ "updated": "2026-12-29T06:53:21+05:30",
  "events": [
   {
    "id": "luma-1lyovii0",
@@ -13,30 +13,6 @@
    "url": "https://luma.com/1lyovii0",
    "note": "free · individual · ₹45k HackerRank credits · year-end quiz comp",
    "category": "hackathon"
-  },
-  {
-   "id": "luma-avhxlwpu",
-   "title": "Funda Meetup BLR",
-   "kind": "meetup",
-   "mode": "blr",
-   "start": "2026-12-28T18:00:00.000+05:30",
-   "end": "2026-12-28T21:00:00.000+05:30",
-   "venue": "Bengaluru",
-   "url": "https://luma.com/avhxlwpu",
-   "note": "",
-   "category": "meetup"
-  },
-  {
-   "id": "luma-q4vlj14e",
-   "title": "Founders Dinner: The Kora Chapter",
-   "kind": "meetup",
-   "mode": "blr",
-   "start": "2026-12-28T19:00:00.000+05:30",
-   "end": "2026-12-28T21:00:00.000+05:30",
-   "venue": "Zo House Bangalore (Koramangala), Bengaluru",
-   "url": "https://luma.com/q4vlj14e",
-   "note": "₹1,299 · founders dinner at Zo House Koramangala · approval required",
-   "category": "meetup"
   },
   {
    "id": "luma-pzbw2836",
@@ -72,6 +48,18 @@
    "venue": "Bengaluru",
    "url": "https://luma.com/d48b5i34",
    "note": "",
+   "category": "meetup"
+  },
+  {
+   "id": "luma-5m02q316",
+   "title": "Bengaluru Startup Meetup : Zero to Founder",
+   "kind": "meetup",
+   "mode": "blr",
+   "start": "2027-01-02T18:00:00.000+05:30",
+   "end": "2027-01-02T20:00:00.000+05:30",
+   "venue": "Founder Startup House Bangalore, Bengaluru",
+   "url": "https://luma.com/5m02q316",
+   "note": "eChai · entrepreneurship fundamentals session · open registration · Founder Startup House Koramangala",
    "category": "meetup"
   },
   {
@@ -124,6 +112,18 @@
    "category": "meetup"
   },
   {
+   "id": "luma-rdhpopsi",
+   "title": "Startup Founders Meetup by CEDAT",
+   "kind": "meetup",
+   "mode": "blr",
+   "start": "2027-01-07T18:00:00.000+05:30",
+   "end": "2027-01-07T20:00:00.000+05:30",
+   "venue": "Adda space, Bengaluru",
+   "url": "https://luma.com/rdhpopsi",
+   "note": "founders + co-founders, real talk · Adda space · approval required",
+   "category": "meetup"
+  },
+  {
    "id": "luma-gi3bqj24",
    "title": "Tech Talks & Drinks with Monty & Anna Widenius | Bengaluru",
    "kind": "meetup",
@@ -153,7 +153,7 @@
    "kind": "meetup",
    "mode": "blr",
    "start": "2027-01-08T17:30:00.000+05:30",
-   "end": "2027-01-08T20:00:00.000+05:30",
+   "end": "2027-01-08T20:30:00.000+05:30",
    "venue": "Gangamuthanahalli",
    "url": "https://luma.com/a7t0k8pf",
    "note": "",
@@ -192,18 +192,6 @@
    "end": "2027-01-09T13:30:00.000+05:30",
    "venue": "Bengaluru",
    "url": "https://luma.com/h69gqmg7",
-   "note": "",
-   "category": "meetup"
-  },
-  {
-   "id": "luma-my1u7via",
-   "title": "Face Off Automation: Create Youtube Channel Hackathon",
-   "kind": "meetup",
-   "mode": "blr",
-   "start": "2027-01-09T11:00:00.000+05:30",
-   "end": "2027-01-09T20:00:00.000+05:30",
-   "venue": "Bengaluru",
-   "url": "https://luma.com/my1u7via",
    "note": "",
    "category": "meetup"
   },
