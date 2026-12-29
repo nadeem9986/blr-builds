@@ -68,6 +68,11 @@ function check(list, now) {
 
     if (typeof event.title !== 'string' || !event.title.trim()) fail(`${where}: no title`);
     if (!MODES.has(event.mode)) fail(`${where}: mode is ${JSON.stringify(event.mode)}, not blr or online`);
+    // A Bengaluru event with no venue is not something anyone can go to, and the card
+    // renders it as a title with a dangling separator after it.
+    else if (event.mode === 'blr' && (typeof event.venue !== 'string' || !event.venue.trim())) {
+      fail(`${where}: a blr event needs a venue, got ${JSON.stringify(event.venue)}`);
+    }
     if (typeof event.url !== 'string' || !/^https?:\/\//.test(event.url)) fail(`${where}: url is not a link`);
 
     const start = Date.parse(event.start);
