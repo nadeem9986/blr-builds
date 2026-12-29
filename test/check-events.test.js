@@ -7,7 +7,7 @@ const assert = require('node:assert');
 const path = require('node:path');
 const { check } = require(path.join(__dirname, '..', 'scripts', 'check-events.js'));
 
-const event = { id: 'luma-x', title: 'Build night', mode: 'blr', url: 'https://luma.com/x', start: '2027-01-10T10:00:00+05:30', end: '2027-01-10T18:00:00+05:30' };
+const event = { id: 'luma-x', title: 'Build night', mode: 'blr', venue: 'Church Street', url: 'https://luma.com/x', start: '2027-01-10T10:00:00+05:30', end: '2027-01-10T18:00:00+05:30' };
 const list = (updated) => ({ version: 1, updated, events: [event] });
 const NOW = Date.parse('2026-12-28T10:00:00+05:30');
 
@@ -28,19 +28,28 @@ test('a list from last week fails and names how old it is', () => {
 });
 
 test('a row that ended before the refresh is refused, even with a live one beside it', () => {
-  const stale = { id: 'luma-old', title: 'Two days ago', mode: 'blr', url: 'https://luma.com/b', start: '2026-12-26T19:00:00+05:30', end: '2026-12-26T21:00:00+05:30' };
+  const stale = { id: 'luma-old', title: 'Two days ago', mode: 'blr', venue: 'Indiranagar', url: 'https://luma.com/b', start: '2026-12-26T19:00:00+05:30', end: '2026-12-26T21:00:00+05:30' };
   const problems = check({ version: 1, updated: '2026-12-28T07:07:18+05:30', events: [event, stale] }, NOW);
   assert.strictEqual(problems.length, 1);
   assert.match(problems[0], /should have dropped it/);
 });
 
 test('a row that ended an hour before the refresh is still allowed', () => {
-  const morning = { id: 'luma-am', title: 'Ended this morning', mode: 'blr', url: 'https://luma.com/c', start: '2026-12-28T05:00:00+05:30', end: '2026-12-28T06:30:00+05:30' };
+  const morning = { id: 'luma-am', title: 'Ended this morning', mode: 'blr', venue: 'Koramangala', url: 'https://luma.com/c', start: '2026-12-28T05:00:00+05:30', end: '2026-12-28T06:30:00+05:30' };
   assert.deepStrictEqual(check({ version: 1, updated: '2026-12-28T07:07:18+05:30', events: [event, morning] }, NOW), []);
 });
 
+test('a Bengaluru event with no venue is refused; an online one needs none', () => {
+  const roomless = { ...event, id: 'luma-nowhere', venue: '' };
+  const problems = check({ version: 1, updated: '2026-12-28T07:07:18+05:30', events: [event, roomless] }, NOW);
+  assert.strictEqual(problems.length, 1);
+  assert.match(problems[0], /needs a venue/);
+  const online = { ...event, id: 'luma-web', mode: 'online', venue: undefined };
+  assert.deepStrictEqual(check({ version: 1, updated: '2026-12-28T07:07:18+05:30', events: [online] }, NOW), []);
+});
+
 test('an event that ends when it starts is refused', () => {
-  const flat = { id: 'luma-flat', title: 'Zero length', mode: 'blr', url: 'https://luma.com/z', start: '2027-01-10T10:00:00+05:30', end: '2027-01-10T10:00:00+05:30' };
+  const flat = { id: 'luma-flat', title: 'Zero length', mode: 'blr', venue: 'Jayanagar', url: 'https://luma.com/z', start: '2027-01-10T10:00:00+05:30', end: '2027-01-10T10:00:00+05:30' };
   const problems = check({ version: 1, updated: '2026-12-28T07:07:18+05:30', events: [event, flat] }, NOW);
   assert.strictEqual(problems.length, 1);
   assert.match(problems[0], /no time range/);
