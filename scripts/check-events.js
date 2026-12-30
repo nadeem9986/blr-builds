@@ -54,6 +54,7 @@ function check(list, now) {
   }
 
   const seen = new Map();
+  const seenUrls = new Map(); // url + start time -> first index
   let live = 0;
 
   list.events.forEach((event, index) => {
@@ -74,6 +75,15 @@ function check(list, now) {
       fail(`${where}: a blr event needs a venue, got ${JSON.stringify(event.venue)}`);
     }
     if (typeof event.url !== 'string' || !/^https?:\/\//.test(event.url)) fail(`${where}: url is not a link`);
+    // The scan adds a row per link. When the same event comes back under a new id it is
+    // in the list twice, and the widget shows the same meetup in two slots.
+    // The same link can carry two related events (a workshop and the hackathon it leads
+    // to), so only a row that repeats a link *and* a start time is the same listing twice.
+    else {
+      const key = `${event.url}|${event.start}`;
+      if (seenUrls.has(key)) fail(`${where}: the same link at the same start time is listed twice, first at events[${seenUrls.get(key)}]`);
+      else seenUrls.set(key, index);
+    }
 
     const start = Date.parse(event.start);
     const end = Date.parse(event.end);
