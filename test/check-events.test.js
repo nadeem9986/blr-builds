@@ -40,7 +40,7 @@ test('a row that ended an hour before the refresh is still allowed', () => {
 });
 
 test('a Bengaluru event with no venue is refused; an online one needs none', () => {
-  const roomless = { ...event, id: 'luma-nowhere', venue: '' };
+  const roomless = { ...event, id: 'luma-nowhere', venue: '', url: 'https://luma.com/nowhere' };
   const problems = check({ version: 1, updated: '2026-12-28T07:07:18+05:30', events: [event, roomless] }, NOW);
   assert.strictEqual(problems.length, 1);
   assert.match(problems[0], /needs a venue/);
@@ -68,4 +68,17 @@ test('a list whose version is missing or not a whole number is refused', () => {
 test('a timestamp with no zone is still refused before the age is considered', () => {
   const problems = check(list('2026-12-28T07:05:00'), NOW);
   assert.ok(problems.some((p) => /zone offset/.test(p)));
+});
+
+test('the same event listed twice under two ids is refused', () => {
+  const twin = { ...event, id: 'luma-x-copy' };
+  const problems = check({ version: 1, updated: '2026-12-28T07:05:00+05:30', events: [event, twin] }, NOW);
+  assert.strictEqual(problems.length, 1);
+  assert.match(problems[0], /listed twice/);
+});
+
+test('one link can carry two events at different times', () => {
+  // the live list has a workshop and the hackathon it leads to behind one Luma link
+  const later = { ...event, id: 'luma-x-main', title: 'The hackathon itself', start: '2027-03-05T09:00:00+05:30', end: '2027-03-05T17:00:00+05:30' };
+  assert.deepStrictEqual(check({ version: 1, updated: '2026-12-28T07:05:00+05:30', events: [event, later] }, NOW), []);
 });
