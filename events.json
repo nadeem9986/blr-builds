@@ -1,19 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-31T07:12:43+05:30",
+ "updated": "2027-01-01T07:07:03+05:30",
  "events": [
-  {
-   "id": "luma-pzbw2836",
-   "title": "Last Commit 2026 · New Year's Eve at Hackyard House",
-   "kind": "meetup",
-   "mode": "blr",
-   "start": "2026-12-31T20:00:00.000+05:30",
-   "end": "2027-01-01T01:00:00.000+05:30",
-   "venue": "BTM Layout, Bengaluru",
-   "url": "https://luma.com/pzbw2836",
-   "note": "",
-   "category": "meetup"
-  },
   {
    "id": "luma-d48b5i34",
    "title": "Reality Check: Pitch Your Idea to 10 Real People",
@@ -253,6 +241,30 @@
    "venue": "Adda space, Bengaluru",
    "url": "https://luma.com/zegs6ntx",
    "note": "founder stories, honest conversations · Adda space · approval required",
+   "category": "meetup"
+  },
+  {
+   "id": "luma-4wpfb1qt",
+   "title": "Startup Ecosystem Meetup by CEDAT",
+   "kind": "meetup",
+   "mode": "blr",
+   "start": "2027-01-13T18:00:00.000+05:30",
+   "end": "2027-01-13T20:00:00.000+05:30",
+   "venue": "IKP EDEN, Bengaluru",
+   "url": "https://luma.com/4wpfb1qt",
+   "note": "founders, investors and enablers, open discussion · IKP EDEN · approval required",
+   "category": "meetup"
+  },
+  {
+   "id": "luma-cfetg8wj",
+   "title": "Tech Founders Walk",
+   "kind": "meetup",
+   "mode": "blr",
+   "start": "2027-01-16T08:15:00.000+05:30",
+   "end": "2027-01-16T10:30:00.000+05:30",
+   "venue": "Bengaluru",
+   "url": "https://luma.com/cfetg8wj",
+   "note": "morning walk with founders and builders · location shared on registration",
    "category": "meetup"
   },
   {
