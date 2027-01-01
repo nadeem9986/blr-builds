@@ -52,6 +52,13 @@ function check(list, now) {
     const hours = Math.round((now - stamped) / 3600000);
     fail(`updated is ${hours} hours old, so the daily scan has not refreshed this list`);
   }
+  // A stamp in the future turns off both guards: the list is never old, and the "ended before
+  // the refresh" check below compares against a moment that has not happened, so rows that
+  // have already finished pass it. A clock wrong by a day, or a zone written the wrong way
+  // round, is worth stopping for. Ten minutes of skew is allowed.
+  if (!Number.isNaN(stamped) && stamped - now > 10 * 60 * 1000) {
+    fail(`updated is in the future (${list.updated}), so the scan's clock is wrong and this list cannot be trusted`);
+  }
 
   const seen = new Map();
   const seenUrls = new Map(); // url + start time -> first index
