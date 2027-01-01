@@ -82,3 +82,15 @@ test('one link can carry two events at different times', () => {
   const later = { ...event, id: 'luma-x-main', title: 'The hackathon itself', start: '2027-03-05T09:00:00+05:30', end: '2027-03-05T17:00:00+05:30' };
   assert.deepStrictEqual(check({ version: 1, updated: '2026-12-28T07:05:00+05:30', events: [event, later] }, NOW), []);
 });
+
+test('a stamp in the future is refused, because it turns off both guards', () => {
+  // Two hours ahead of NOW. Nothing else is wrong with the list, and without this check it
+  // passes: it is not old, and an event that ended this morning is not "before the refresh".
+  const problems = check(list('2026-12-28T12:00:00+05:30'), NOW);
+  assert.strictEqual(problems.length, 1);
+  assert.match(problems[0], /in the future/);
+});
+
+test('a few minutes of clock skew is not a failure', () => {
+  assert.deepStrictEqual(check(list('2026-12-28T10:05:00+05:30'), NOW), []);
+});
