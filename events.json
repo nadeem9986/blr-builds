@@ -1,19 +1,7 @@
 {
  "version": 1,
- "updated": "2027-01-01T07:07:03+05:30",
+ "updated": "2027-01-02T07:15:17+05:30",
  "events": [
-  {
-   "id": "luma-d48b5i34",
-   "title": "Reality Check: Pitch Your Idea to 10 Real People",
-   "kind": "meetup",
-   "mode": "blr",
-   "start": "2027-01-02T10:30:00.000+05:30",
-   "end": "2027-01-02T13:30:00.000+05:30",
-   "venue": "Bengaluru",
-   "url": "https://luma.com/d48b5i34",
-   "note": "",
-   "category": "meetup"
-  },
   {
    "id": "luma-5m02q316",
    "title": "Bengaluru Startup Meetup : Zero to Founder",
@@ -36,18 +24,6 @@
    "venue": "Founder Startup House Bangalore, Bengaluru",
    "url": "https://luma.com/ufu83t3m",
    "note": "eChai informal founders gathering · Founder Startup House Koramangala · open registration",
-   "category": "meetup"
-  },
-  {
-   "id": "luma-z8pjieah",
-   "title": "Sandbox #13: Nights & Weekends",
-   "kind": "build jam",
-   "mode": "blr",
-   "start": "2027-01-03T19:00:00.000+05:30",
-   "end": "2027-01-03T22:00:00.000+05:30",
-   "venue": "Tapas Reading Cafe, Bengaluru",
-   "url": "https://luma.com/z8pjieah",
-   "note": "co-work + demo session for builders · Tapas Reading Cafe · open registration",
    "category": "meetup"
   },
   {
@@ -148,6 +124,18 @@
    "category": "meetup"
   },
   {
+   "id": "luma-85xxqbjq",
+   "title": "Game Jam 2027 January Edition (Bengaluru)",
+   "kind": "build jam",
+   "mode": "blr",
+   "start": "2027-01-08T18:00:00.000+05:30",
+   "end": "2027-01-08T22:00:00.000+05:30",
+   "venue": "Sherlock.sh India HQ, Bengaluru",
+   "url": "https://luma.com/85xxqbjq",
+   "note": "build a playable game in one evening · Sherlock.sh HQ · approval required",
+   "category": "hackathon"
+  },
+  {
    "id": "luma-kxh3bsad",
    "title": "North Bengaluru Startups Meetup by CEDAT",
    "kind": "meetup",
@@ -182,6 +170,18 @@
    "venue": "Bruno office, Roopena Agrahara, Bengaluru",
    "url": "https://luma.com/6wjswjqu",
    "note": "₹1.35L pool · prototype + demo video, top 10 present live · application-based"
+  },
+  {
+   "id": "luma-d48b5i34",
+   "title": "Reality Check: Pitch Your Idea to 10 Real People",
+   "kind": "meetup",
+   "mode": "blr",
+   "start": "2027-01-09T10:30:00.000+05:30",
+   "end": "2027-01-09T13:30:00.000+05:30",
+   "venue": "Bengaluru",
+   "url": "https://luma.com/d48b5i34",
+   "note": "",
+   "category": "meetup"
   },
   {
    "id": "luma-h69gqmg7",
